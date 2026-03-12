@@ -10,7 +10,7 @@ Este projeto foi desenvolvido pelo grupo:
 * **Bernardo Braga Perobeli (RM 562468)**
 
 ## 💡 Contato / Deploy
-- Link do Deploy no Streamlit: `[Adicione o link do Streamlit Cloud aqui se o projeto for hospedado]`
+- Link do Deploy no Streamlit: [https://checkpoint1-pneumonia.streamlit.app/](https://checkpoint1-pneumonia.streamlit.app/)
 
 ## 📋 Funcionalidades
 
