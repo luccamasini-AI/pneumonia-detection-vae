@@ -1,0 +1,19 @@
+# Ambiente Virtual (O mais importante!)
+venv/
+.venv/
+env/
+
+# Arquivos de Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos do Streamlit
+.streamlit/
+
+# Arquivos do Sistema
+.DS_Store
+Thumbs.db
+
+# Opcional: Arquivos de log ou temporários
+*.log
