@@ -37,8 +37,8 @@ A arquitetura do projeto foi desenhada sob os princípios de **Machine Learning 
 
 ### 1. Clonando o Repositório
 ```bash
-git clone https://github.com/SEU_USUARIO/CheckPoint_VAE_Pneumonia.git
-cd CheckPoint_VAE_Pneumonia
+git clone https://github.com/luccamasini-AI/pneumonia-detection-vae.git
+cd pneumonia-detection-vae
 ```
 
 ### 2. Ambiente Virtual
