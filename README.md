@@ -64,9 +64,9 @@ streamlit run app.py
 ---
 
 ## 📂 Contribuição e Equipe
-Desenvolvido colaborativamente como projeto acadêmico de excelência por:
-* **Lucca Phelipe Masini (RM 564121)**
-* **Luiz Henrique Poss (RM 562177)**
-* **Igor Paixão Sarak (RM 563726)**
-* **Bernardo Braga Perobeli (RM 562468)**
+Desenvolvido colaborativamente como projeto acadêmico (FIAP) por:
+* **Lucca Phelipe Masini**
+* **Luiz Henrique Poss**
+* **Igor Paixão Sarak**
+* **Bernardo Braga Perobeli**
 
